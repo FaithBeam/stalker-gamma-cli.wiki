@@ -1,10 +1,10 @@
 [Video Instructions](https://www.youtube.com/watch?v=Y48kI_tO66w)
 
-**Prerequisites**
+## Prerequisites
 
 - [Homebrew](https://brew.sh/)
 
-**Install**
+## Sikarugir
 
 1. Install stalker-gamma-cli
     ```bash
@@ -37,3 +37,4 @@
     - vcrun2022
 8. Run bottle which opens ModOrganizer, select Anomaly DX11.exe
 9. Play
+
