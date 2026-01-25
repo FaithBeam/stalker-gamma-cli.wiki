@@ -47,6 +47,10 @@ After following [Prerequisites](#Prerequisites) section:
 
 ### Prerequisites
 
+- Install Rosetta2
+    ```
+    softwareupdate --install-rosetta --agree-to-license
+    ```
 - Install winetricks and zenity:
     ```
     brew install winetricks zenity
