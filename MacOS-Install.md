@@ -1,3 +1,5 @@
+Perform prerequisites and then choose either Sikarugir or Heroic method.
+
 ## Prerequisites
 
 - [Homebrew](https://brew.sh/)
