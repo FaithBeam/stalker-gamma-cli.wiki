@@ -43,3 +43,35 @@ After following [Prerequisites](#Prerequisites) section:
 6. Run bottle which opens ModOrganizer, select Anomaly DX11.exe
 7. Play
 
+## Heroic Games Launcher Method
+
+### Prerequisites
+
+- Install winetricks and zenity:
+    ```
+    brew install winetricks zenity
+    ```
+
+1. Install [Heroic Games Launcher](https://heroicgameslauncher.com)
+2. Open Heroic
+3. Install Wine-Crossover-latest
+    - Wine Manager > Wine-Crossover > Wine-Crossover-latest
+4. Create Stalker GAMMA game
+    - Library > ADD GAME
+        - Title: Stalker GAMMA
+        - Show Wine Settings > Wine Version: Wine Crossover
+        - Select Executable: gamma/ModOrganizer.exe
+    - Finish
+5. Enable DXVK
+    - Stalker GAMMA Settings > Check Auto Install/Update DXVK on Prefix
+6. Install Winetricks dependencies:
+    - Stalker GAMMA Settings > Winetricks:
+        - d3dcompiler_43
+        - d3dcompiler_47
+        - d3dx10
+        - d3dx11_43
+        - d3dx9
+        - vcrun2022
+7. Run game > ModOrganizer opens
+8. Select Anomaly DX11.exe
+9. Play
