@@ -1,5 +1,3 @@
-[Video Instructions](https://www.youtube.com/watch?v=Y48kI_tO66w)
-
 ## Prerequisites
 
 - [Homebrew](https://brew.sh/)
@@ -21,6 +19,8 @@
     ```
 
 ## Sikarugir Method
+
+[Video Instructions](https://www.youtube.com/watch?v=Y48kI_tO66w)
 
 After following [Prerequisites](#Prerequisites) section:
 
