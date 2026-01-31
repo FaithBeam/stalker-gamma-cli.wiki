@@ -31,7 +31,7 @@ After following [Prerequisites](#Prerequisites) section:
     brew install --cask Sikarugir-App/sikarugir/sikarugir
     ```
 2. Create WINE bottle with Sikarugir creator
-3. Configure bottle to use DXVK
+3. Configure bottle to use D3DMetal or DXVK
 4. Configure bottle to run gamma/gamma/ModOrganizer.exe
 5. Install winetricks dependencies in bottle
     - d3dcompiler_43
