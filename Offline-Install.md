@@ -11,7 +11,7 @@ https://gofile.io/d/c3n4UC
 
 ## Instructions
 
-1. Download a cache archive from the link above. It will be ~45GB.
+1. Download a cache archive from the link above. It is ~45GB.
 2. Download modpack_maker_list.txt
 3. Download modlist.txt
 4. Extract archive to where you defined the cache from the `stalker-gamma config create` command
