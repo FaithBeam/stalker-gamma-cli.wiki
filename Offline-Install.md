@@ -1,4 +1,4 @@
-This is how you can perform an offline install from a cache archive.
+This is how you can perform an offline install from a cache archive. The cache will not be updated and the cli will not try to contact the internet.
 
 https://gofile.io/d/c3n4UC
 
