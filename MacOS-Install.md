@@ -12,9 +12,9 @@ Perform prerequisites and then choose either Sikarugir or Heroic method.
 2. Install Stalker GAMMA
     ```bash
     stalker-gamma config create \
-    --anomaly ~/gamma/anomaly \
-    --gamma ~/gamma/gamma \
-    --cache ~/gamma/cache \
+    --anomaly gamma/anomaly \
+    --gamma gamma/gamma \
+    --cache gamma/cache \
     --download-threads 4
 
     stalker-gamma full-install
