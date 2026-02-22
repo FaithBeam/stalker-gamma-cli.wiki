@@ -2,6 +2,15 @@ This is how you can perform an offline install from a cache archive. The cache w
 
 https://gofile.io/d/c3n4UC
 
+## Prerequisites
+
+- An archive manager that can extract tar file compressed with zstd (.tar.zst)
+    - Linux: Probably any archive manager
+    - MacOs: Keka
+    - Windows: 7z 26.00 or newer (need to extract twice though)
+
+## Instructions
+
 1. Download a cache archive from the link above. It will be ~45GB.
 2. Download modpack_maker_list.txt
 3. Download modlist.txt
