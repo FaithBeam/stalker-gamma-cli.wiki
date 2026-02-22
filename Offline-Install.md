@@ -8,7 +8,7 @@ https://gofile.io/d/c3n4UC
     - Linux: Probably any archive manager
     - MacOs: Keka
     - Windows: 7z 26.00 or newer (need to extract twice though)
-- [stalker-gamma-cli](https://github.com/FaithBeam/stalker-gamma-cli/releases) version 1.14.1 or greater
+- [stalker-gamma-cli](https://github.com/FaithBeam/stalker-gamma-cli/releases) version 1.14.2 or greater
 
 ## Instructions
 
