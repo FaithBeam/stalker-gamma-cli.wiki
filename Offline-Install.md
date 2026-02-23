@@ -1,7 +1,5 @@
 This is how you can perform an offline install from a cache archive. The cache will not be updated and the cli will not try to contact the internet.
 
-https://gofile.io/d/c3n4UC
-
 ## Prerequisites
 
 - An archive manager that can extract tar file compressed with zstd (.tar.zst)
@@ -11,6 +9,8 @@ https://gofile.io/d/c3n4UC
 - [stalker-gamma-cli](https://github.com/FaithBeam/stalker-gamma-cli/releases) version 1.14.2 or greater
 
 ## Instructions
+
+https://gofile.io/d/c3n4UC
 
 1. Download a cache archive from the link above. It is ~45GB.
 2. Download modpack_maker_list.txt
