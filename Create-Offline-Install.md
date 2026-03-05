@@ -1,4 +1,4 @@
-You can create your own cache backup that can be installed completely offline.
+You can create your own cache backup that can be installed completely offline. [Offline Install](https://github.com/FaithBeam/stalker-gamma-cli/wiki/Offline-Install)
 
 ## Prerequisites
 
