@@ -19,6 +19,8 @@
 
 ## Chocolatey (Preferred)
 
+Note: Published Chocolatey versions may be slightly out of date
+
 You can use [chocolatey](https://chocolatey.org) to install stalker-gamma:
 
 ```powershell
