@@ -39,7 +39,7 @@ stalker-gamma config create \
 --gamma gamma/gamma \
 --cache gamma/cache \
 --download-threads 2 \
---mod-list-url https://github.com/FaithBeam/gamma-dx8-and-dx9/raw/refs/heads/main/potato-mode/modlist.txt
+--mod-list-url https://github.com/FaithBeam/gamma-dx8-and-dx9/raw/refs/heads/main/potato-mode/modlist.txt \
 --mod-pack-maker-url https://github.com/FaithBeam/gamma-dx8-and-dx9/raw/refs/heads/main/potato-mode/modpack_maker_list.txt
 ```
 
