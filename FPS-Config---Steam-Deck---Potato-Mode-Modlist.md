@@ -51,4 +51,4 @@ stalker-gamma full-install
 
 3) Change ModOrganizer executable to either dx9 or dx8
 
-![Screenshot 2026-03-07 at 3 36 38 PM](https://github.com/user-attachments/assets/ee3b4266-adf8-47af-b255-bb673d6dbd34)
+![Screenshot 2026-03-07 at 4 21 09 PM](https://github.com/user-attachments/assets/52f84b3c-da4d-456d-9126-a666799585ab)
