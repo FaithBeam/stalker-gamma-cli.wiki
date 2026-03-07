@@ -30,14 +30,3 @@
     - d3dx9
     - vcrun2022
     
-## Arch Linux AUR
-
-[stalker-gamma-cli-bin](https://aur.archlinux.org/packages/stalker-gamma-cli-bin)
-
-```bash
-yay -S stalker-gamma-cli-bin
-```
-
-**Note**
-
-This AUR package is not maintained by me. I may or may not be able to help with broken installs using this method.
