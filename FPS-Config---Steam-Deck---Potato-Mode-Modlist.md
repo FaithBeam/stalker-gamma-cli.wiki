@@ -1,3 +1,5 @@
+Thanks to [gamma-dx8-and-dx9](https://github.com/veerserif/gamma-dx8-and-dx9)
+
 ## Steam Deck
 
 1) Create config with dx8/dx9 mod list
