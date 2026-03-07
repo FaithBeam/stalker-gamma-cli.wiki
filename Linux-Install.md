@@ -11,8 +11,7 @@
    ./stalker-gamma+linux.x64.AppImage config create \
    --anomaly gamma/anomaly \
    --gamma gamma/gamma \
-   --cache gamma/cache \
-   --download-threads 2
+   --cache gamma/cache
     ```
 5. Full Install
     ```bash
