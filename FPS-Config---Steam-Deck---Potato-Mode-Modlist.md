@@ -9,7 +9,6 @@ stalker-gamma config create \
 --anomaly gamma/anomaly \
 --gamma gamma/gamma \
 --cache gamma/cache \
---download-threads 2 \
 --mod-list-url https://github.com/veerserif/gamma-dx8-and-dx9/raw/refs/heads/main/G.A.M.M.A.%20DX8%20and%20DX9%20-%200.9.4/modlist.txt
 ```
 
@@ -38,7 +37,6 @@ stalker-gamma config create \
 --anomaly gamma/anomaly \
 --gamma gamma/gamma \
 --cache gamma/cache \
---download-threads 2 \
 --mod-list-url https://github.com/FaithBeam/gamma-dx8-and-dx9/raw/refs/heads/main/potato-mode/modlist.txt \
 --mod-pack-maker-url https://github.com/FaithBeam/gamma-dx8-and-dx9/raw/refs/heads/main/potato-mode/modpack_maker_list.txt
 ```
