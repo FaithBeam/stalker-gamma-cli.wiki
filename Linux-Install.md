@@ -1,3 +1,10 @@
+## Prerequisites
+
+- unzip
+- fuse2
+
+Refer to your package manager on how to install these. unzip very likely is already installed, fuse2, maybe not.
+
 ## Manual
 
 1. Download either x64 or arm64 .AppImage from the [Releases](https://github.com/FaithBeam/stalker-gamma-cli/releases) page
