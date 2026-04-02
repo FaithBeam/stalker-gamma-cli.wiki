@@ -2,6 +2,8 @@ Welcome to the advanced wiki! You'll find more in-depth explanations/options her
 
 ## Download Threads
 
+Download Threads = number of concurrent downloads and extracts
+
 You can set any amount of download threads you want (replace X):
 
 ```bash
