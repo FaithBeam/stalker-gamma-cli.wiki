@@ -61,26 +61,17 @@ This script:
 
 ### Manual Install
 
-1. Crossover: Create Stalker Gamma bottle
-    - Bottle > New Bottle (⌘N)
-2. Terminal: Install winetricks dependencies into Stalker Gamma bottle
-    1) ```bash
-       WINEPREFIX=PATH_TO_YOUR_BOTTLE winetricks --unattended --force d3dcompiler_43 d3dcompiler_47 d3dx10 d3dx11_43 d3dx9 vcrun2022
-       ```
-3. Crossover: Add ModOrganizer shortcut to Stalker Gamma bottle
-    1) Run Command > Browse > gamma/gamma/ModOrganizer.exe > Save Command As Launcher
-4. Crossover: Set D3DMetal or DXVK as Graphics backend
-5. Crossover: Run ModOrganizer
+1. Crossover: Create Stalker Gamma bottle (⌘N)
+    - Bottle Type (Windows 10)
+2. Crossover: Install Application Into Bottle
+    - Core Fonts
+    - DirectX for Modern Games
+    - Microsoft Visual C++ Redistributable (latest) (64-bit)
+3. Crossover: Add ModOrganizer as a command
+    - Run Command
+    - Browse to ModOrganizer.exe downloaded by stalker-gamma-cli. Something like gamma/gamma/ModOrganizer.exe
 
-#### How to get bottle path
 
-1) Crossover: Bottle Actions > "Open C: Drive"
-2) Finder: View > Show Path Bar (⌥⌘P)
-3) Finder: Right click the parent folder of 'drive_c' > Copy "Stalker Gamma" as Pathname
-
-Bottle path looks like this:
-
-`'/Users/tech/Library/Application Support/CrossOver/Bottles/Stalker GAMMA'`
 
 ## Sikarugir Method
 
