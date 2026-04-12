@@ -26,12 +26,29 @@ Perform prerequisites and then choose Crossover, Sikarugir or Heroic method.
 
 - [Crossover](https://www.codeweavers.com/crossover)
 - winetricks
-- wine-stable
-  ```bash
-  brew install winetricks wine-stable
-  ```
 
-### Install
+### Scripted Install
+
+1. Open terminal and run command:
+
+    ```bash
+    BOTTLENAME="Stalker GAMMA" && \
+    CXAPPPATH="/Applications/CrossOver.app" && \
+    BOTTLEPATH="$HOME/Library/Application Support/CrossOver/Bottles/$BOTTLENAME" && \
+    CXBOTTLECONFPATH="$BOTTLEPATH/cxbottle.conf" && \
+    CXCROSSOVERPATH="$CXAPPPATH/Contents/SharedSupport/CrossOver" && \
+    CXWINESERVERPATH="$CXCROSSOVERPATH/bin/wineserver" && \
+    CXWINEPATH="$CXCROSSOVERPATH/lib/wine/x86_64-unix/wine" && \
+    "$CXCROSSOVERPATH/bin/cxbottle" --create --bottle "$BOTTLENAME" --template win10_64 && \
+    echo '"WINEMSYNC" = "1"' >> "$CXBOTTLECONFPATH" && \
+    echo '"CX_GRAPHICS_BACKEND" = "d3dmetal"' >> "$CXBOTTLECONFPATH" && \
+    WINEPREFIX="$BOTTLEPATH" WINESERVER="$CXWINESERVERPATH" WINE="$CXWINEPATH" winetricks --unattended --force --optout d3dcompiler_43 d3dcompiler_47 d3dx10 d3dx11_43 d3dx9 vcrun2022 && \
+    open "$CXAPPPATH"
+    ```
+
+- Replace BOTTLENAME and CXAPPPATH as necessary
+
+### Manual Install
 
 1. Crossover: Create Stalker Gamma bottle
     - Bottle > New Bottle (⌘N)
