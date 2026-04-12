@@ -27,6 +27,4 @@ stalker-gamma-cli config set DownloadThreads X
 
 In instances where you're download speed limited per ModDb addon, increasing Download Threads by a lot helps. How to know you're download speed limited? If each curl download speed in ~2/mbs you're probably limited.
 
-<img width="1288" height="862" alt="image" src="https://github.com/user-attachments/assets/f4f0d0f2-f6bf-4a42-a790-47294feaf7f6" />
-
 If you have the processing power, you can increase your download threads by a lot. 10 is a good start in these circumstances.
