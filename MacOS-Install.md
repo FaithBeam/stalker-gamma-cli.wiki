@@ -24,7 +24,7 @@ Perform prerequisites and then choose Crossover, Sikarugir or Heroic method.
 
 ### Prerequisites
 
-- [Crossover](https://www.codeweavers.com/crossover)
+- [Crossover](https://www.codeweavers.com/crossover/download-now)
 
 ### Manual Install
 
