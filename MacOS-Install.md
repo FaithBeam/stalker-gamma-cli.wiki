@@ -1,4 +1,4 @@
-Perform prerequisites and then choose either Sikarugir or Heroic method.
+Perform prerequisites and then choose Crossover, Sikarugir or Heroic method.
 
 ## Prerequisites
 
@@ -19,6 +19,38 @@ Perform prerequisites and then choose either Sikarugir or Heroic method.
 
     stalker-gamma full-install
     ```
+
+## Crossover Method
+
+### Prerequisites
+
+- [Crossover](https://www.codeweavers.com/crossover)
+- winetricks
+  ```bash
+  brew install winetricks
+  ```
+
+### Install
+
+1. Crossover: Create Stalker Gamma bottle
+    - Bottle > New Bottle (⌘N)
+2. Terminal: Install winetricks dependencies into Stalker Gamma bottle
+    1) ```bash
+       WINEPREFIX=PATH_TO_YOUR_BOTTLE winetricks --unattended --force d3dcompiler_43 d3dcompiler_47 d3dx10 d3dx11_43 d3dx9 vcrun2022
+       ```
+3. Crossover: Add ModOrganizer shortcut to Stalker Gamma bottle
+    1) Run Command > Browse > gamma/gamma/ModOrganizer.exe > Save Command As Launcher
+4. Crossover: Run ModOrganizer
+
+#### How to get bottle path
+
+1) Crossover: Bottle Actions > "Open C: Drive"
+2) Finder: View > Show Path Bar (⌥⌘P)
+3) Finder: Right click the parent folder of 'drive_c' > Copy "Stalker Gamma" as Pathname
+
+Bottle path looks like this:
+
+`'/Users/tech/Library/Application Support/CrossOver/Bottles/Stalker GAMMA'`
 
 ## Sikarugir Method
 
