@@ -1,5 +1,20 @@
 Welcome to the advanced wiki! You'll find more in-depth explanations/options here.
 
+## Preserve User Settings
+
+You can preserve your user settings (user.ltx - hotkeys, graphics) between updates by using the switch.
+
+Switch: `--preserve-user-settings`
+
+Commands:
+  - `full-install`
+  - `update apply`
+
+```bash
+stalker-gamma full-install --preserve-user-settings
+stalker-gamma update apply --preserve-user-settings
+```
+
 ## Download Threads
 
 Download Threads = number of concurrent downloads and extracts
