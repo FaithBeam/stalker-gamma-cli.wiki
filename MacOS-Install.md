@@ -29,7 +29,7 @@ Perform prerequisites and then choose Crossover, Sikarugir or Heroic method.
 
 ### Scripted Install
 
-1. Open terminal and run command:
+1. Terminal: Run command:
 
     ```bash
     BOTTLENAME="Stalker GAMMA" && \
@@ -45,8 +45,11 @@ Perform prerequisites and then choose Crossover, Sikarugir or Heroic method.
     WINEPREFIX="$BOTTLEPATH" WINESERVER="$CXWINESERVERPATH" WINE="$CXWINEPATH" winetricks --unattended --force --optout d3dcompiler_43 d3dcompiler_47 d3dx10 d3dx11_43 d3dx9 vcrun2022 && \
     open "$CXAPPPATH"
     ```
+    - Replace BOTTLENAME and CXAPPPATH as necessary
+2. Crossover: Add ModOrganizer shortcut to Stalker Gamma bottle
+    1) Run Command > Browse > gamma/gamma/ModOrganizer.exe > Save Command As Launcher
 
-- Replace BOTTLENAME and CXAPPPATH as necessary
+
 
 ### Manual Install
 
