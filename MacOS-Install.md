@@ -52,7 +52,12 @@ Perform prerequisites and then choose Crossover, Sikarugir or Heroic method.
 2. Crossover: Add ModOrganizer shortcut to Stalker Gamma bottle
     1) Run Command > Browse > gamma/gamma/ModOrganizer.exe > Save Command As Launcher
 
+This script:
 
+1. Creates the Crossover bottle "Stalker GAMMA"
+2. Sets D3DMetal as the graphics backend and enables MSync
+3. Installs `d3dcompiler_43 d3dcompiler_47 d3dx10 d3dx11_43 d3dx9 vcrun2022` dependencies into the bottle via winetricks
+4. Opens Crossover
 
 ### Manual Install
 
