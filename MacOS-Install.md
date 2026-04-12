@@ -26,8 +26,9 @@ Perform prerequisites and then choose Crossover, Sikarugir or Heroic method.
 
 - [Crossover](https://www.codeweavers.com/crossover)
 - winetricks
+- wine-stable
   ```bash
-  brew install winetricks
+  brew install winetricks wine-stable
   ```
 
 ### Install
