@@ -50,6 +50,19 @@ After following [Prerequisites](#Prerequisites) section:
 6. Run bottle which opens ModOrganizer
 7. Play
 
+## Recommended
+
+### Install Multithreaded exes
+
+1. Download and extract latest multithreaded exes by themrdemonized [link](https://github.com/themrdemonized/xray-monolith/releases)
+    - the correct archive contains text MT-TEST
+    
+    <img width="1032" height="358" alt="image" src="https://github.com/user-attachments/assets/771d1a83-b775-4985-b90c-529eb21f1aa0" />
+
+2. Copy or move extracted archive to gamma/anomaly folder and write into/overwrite files. More in-depth guide here: [xray-monolith](https://github.com/themrdemonized/xray-monolith)
+
+    <img width="797" height="319" alt="Screenshot 2026-04-17 at 2 27 19 PM" src="https://github.com/user-attachments/assets/64de3853-1938-42ba-b0fb-3df49235b435" />
+
 ## Note
 
 - Crossover and Heroic methods were listed previously but new versions of Crossover do not work with upcoming [Multithreaded exes](https://github.com/themrdemonized/xray-monolith)
