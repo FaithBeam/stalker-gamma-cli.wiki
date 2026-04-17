@@ -3,6 +3,9 @@ Perform prerequisites and then choose Sikarugir method.
 ## Prerequisites
 
 - [Homebrew](https://brew.sh/)
+    ```bash
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+    ```
 - Rosetta2 (if using M Series mac)
     ```bash
     softwareupdate --install-rosetta --agree-to-license
