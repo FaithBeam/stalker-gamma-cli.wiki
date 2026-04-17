@@ -47,7 +47,7 @@ After following [Prerequisites](#Prerequisites) section:
     - d3dx11_43
     - d3dx9
     - vcrun2022
-6. Run bottle which opens ModOrganizer, select Anomaly DX11.exe
+6. Run bottle which opens ModOrganizer
 7. Play
 
 ## Note
