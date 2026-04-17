@@ -3,6 +3,10 @@ Perform prerequisites and then choose Crossover, Sikarugir or Heroic method.
 ## Prerequisites
 
 - [Homebrew](https://brew.sh/)
+- rosetta (if using M Series mac)
+    ```bash
+    softwareupdate --install-rosetta --agree-to-license
+    ```
 
 1. Install stalker-gamma-cli
     ```bash
