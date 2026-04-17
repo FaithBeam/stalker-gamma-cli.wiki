@@ -50,5 +50,5 @@ After following [Prerequisites](#Prerequisites) section:
 ## Note
 
 - Crossover and Heroic methods were listed previously but new versions of Crossover do not work with upcoming [Multithreaded exes](https://github.com/themrdemonized/xray-monolith)
-  - Crossover 24 is the last version that works, but you then don't have GPTK3
+  - Crossover 24 is the last version that works, but CX 24 doesn't have GPTK3
   - I don't feel like maintaining the Heroic method so off it goes
