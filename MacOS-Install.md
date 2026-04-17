@@ -29,7 +29,7 @@ Perform prerequisites and then choose Sikarugir method.
 
 After following [Prerequisites](#Prerequisites) section:
 
-1. Install Sikarugir
+1. Install [Sikarugir](https://github.com/Sikarugir-App/Sikarugir)
     ```bash
     brew install --cask Sikarugir-App/sikarugir/sikarugir
     ```
