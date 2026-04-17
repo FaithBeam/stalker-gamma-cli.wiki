@@ -1,9 +1,9 @@
-Perform prerequisites and then choose Crossover, Sikarugir or Heroic method.
+Perform prerequisites and then choose Sikarugir method.
 
 ## Prerequisites
 
 - [Homebrew](https://brew.sh/)
-- rosetta (if using M Series mac)
+- Rosetta2 (if using M Series mac)
     ```bash
     softwareupdate --install-rosetta --agree-to-license
     ```
@@ -23,48 +23,6 @@ Perform prerequisites and then choose Crossover, Sikarugir or Heroic method.
 
     stalker-gamma full-install
     ```
-
-## Crossover Method
-
-### Prerequisites
-
-- [Crossover](https://www.codeweavers.com/crossover/download-now)
-- winetricks
-    ```bash
-    brew install winetricks
-    ```
-
-### Scripted Install
-
-1. Terminal: Run command:
-
-    ```bash
-    BOTTLENAME="Stalker GAMMA" && \
-    CXAPPPATH="/Applications/CrossOver.app" && \
-    BOTTLEPATH="$HOME/Library/Application Support/CrossOver/Bottles/$BOTTLENAME" && \
-    CXBOTTLECONFPATH="$BOTTLEPATH/cxbottle.conf" && \
-    CXCROSSOVERPATH="$CXAPPPATH/Contents/SharedSupport/CrossOver" && \
-    CXWINESERVERPATH="$CXCROSSOVERPATH/bin/wineserver" && \
-    CXWINEPATH="$CXCROSSOVERPATH/lib/wine/x86_64-unix/wine" && \
-    "$CXCROSSOVERPATH/bin/cxbottle" --create --bottle "$BOTTLENAME" --template win10_64 && \
-    echo '"WINEMSYNC" = "1"' >> "$CXBOTTLECONFPATH" && \
-    echo '"CX_GRAPHICS_BACKEND" = "d3dmetal"' >> "$CXBOTTLECONFPATH" && \
-    WINEPREFIX="$BOTTLEPATH" WINESERVER="$CXWINESERVERPATH" WINE="$CXWINEPATH" winetricks --unattended --force --optout d3dcompiler_43 d3dcompiler_47 d3dx10 d3dx11_43 d3dx9 vcrun2022 && \
-    open "$CXAPPPATH"
-    ```
-    - Replace BOTTLENAME and CXAPPPATH as necessary
-2. Crossover: Add ModOrganizer shortcut to Stalker Gamma bottle
-    1) Run Command > Browse > gamma/gamma/ModOrganizer.exe > Save Command As Launcher
-
-This script:
-
-1. Creates the Crossover bottle "Stalker GAMMA"
-2. Sets D3DMetal as the graphics backend and enables MSync
-3. Installs `d3dcompiler_43 d3dcompiler_47 d3dx10 d3dx11_43 d3dx9 vcrun2022` dependencies into the bottle via winetricks
-4. Opens Crossover
-
-
-
 ## Sikarugir Method
 
 [Video Instructions](https://www.youtube.com/watch?v=Y48kI_tO66w)
@@ -76,6 +34,7 @@ After following [Prerequisites](#Prerequisites) section:
     brew install --cask Sikarugir-App/sikarugir/sikarugir
     ```
 2. Create WINE bottle with Sikarugir creator
+    - Download and choose `WS12WineCX24.0.7_7`
 3. Configure bottle to use D3DMetal or DXVK
 4. Configure bottle to run gamma/gamma/ModOrganizer.exe
 5. Install winetricks dependencies in bottle
@@ -88,39 +47,8 @@ After following [Prerequisites](#Prerequisites) section:
 6. Run bottle which opens ModOrganizer, select Anomaly DX11.exe
 7. Play
 
-## Heroic Games Launcher Method
+## Note
 
-### Prerequisites
-
-- Install Rosetta2
-    ```
-    softwareupdate --install-rosetta --agree-to-license
-    ```
-- Install winetricks and zenity:
-    ```
-    brew install winetricks zenity
-    ```
-
-1. Install [Heroic Games Launcher](https://heroicgameslauncher.com)
-2. Open Heroic
-3. Install Wine-Crossover-latest
-    - Wine Manager > Wine-Crossover > Wine-Crossover-latest
-4. Create Stalker GAMMA game
-    - Library > ADD GAME
-        - Title: Stalker GAMMA
-        - Show Wine Settings > Wine Version: Wine Crossover
-        - Select Executable: gamma/ModOrganizer.exe
-    - Finish
-5. Enable DXVK
-    - Stalker GAMMA Settings > Check Auto Install/Update DXVK on Prefix
-6. Install Winetricks dependencies:
-    - Stalker GAMMA Settings > Winetricks:
-        - d3dcompiler_43
-        - d3dcompiler_47
-        - d3dx10
-        - d3dx11_43
-        - d3dx9
-        - vcrun2022
-7. Run game > ModOrganizer opens
-8. Select Anomaly DX11.exe
-9. Play
+- Crossover and Heroic methods were listed previously but new versions of Crossover do not work with new upcoming Multithreaded exes
+  - Crossover 24 is the last version that works, but you then don't have GPTK3
+  - I don't feel like maintaining the Heroic method so off it goes
