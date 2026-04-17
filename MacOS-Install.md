@@ -26,17 +26,34 @@ Perform prerequisites and then choose Crossover, Sikarugir or Heroic method.
 
 - [Crossover](https://www.codeweavers.com/crossover/download-now)
 
-### Manual Install
+### Scripted Install
 
-1. Crossover: Create Stalker Gamma bottle (⌘N)
-    - Bottle Type (Windows 10)
-2. Crossover: Install Application Into Bottle
-    - Core Fonts
-    - DirectX for Modern Games
-    - Microsoft Visual C++ Redistributable (latest) (64-bit)
-3. Crossover: Add ModOrganizer as a command
-    - Run Command
-    - Browse to ModOrganizer.exe downloaded by stalker-gamma-cli. Something like gamma/gamma/ModOrganizer.exe
+1. Terminal: Run command:
+
+    ```bash
+    BOTTLENAME="Stalker GAMMA" && \
+    CXAPPPATH="/Applications/CrossOver.app" && \
+    BOTTLEPATH="$HOME/Library/Application Support/CrossOver/Bottles/$BOTTLENAME" && \
+    CXBOTTLECONFPATH="$BOTTLEPATH/cxbottle.conf" && \
+    CXCROSSOVERPATH="$CXAPPPATH/Contents/SharedSupport/CrossOver" && \
+    CXWINESERVERPATH="$CXCROSSOVERPATH/bin/wineserver" && \
+    CXWINEPATH="$CXCROSSOVERPATH/lib/wine/x86_64-unix/wine" && \
+    "$CXCROSSOVERPATH/bin/cxbottle" --create --bottle "$BOTTLENAME" --template win10_64 && \
+    echo '"WINEMSYNC" = "1"' >> "$CXBOTTLECONFPATH" && \
+    echo '"CX_GRAPHICS_BACKEND" = "d3dmetal"' >> "$CXBOTTLECONFPATH" && \
+    WINEPREFIX="$BOTTLEPATH" WINESERVER="$CXWINESERVERPATH" WINE="$CXWINEPATH" winetricks --unattended --force --optout d3dcompiler_43 d3dcompiler_47 d3dx10 d3dx11_43 d3dx9 vcrun2022 && \
+    open "$CXAPPPATH"
+    ```
+    - Replace BOTTLENAME and CXAPPPATH as necessary
+2. Crossover: Add ModOrganizer shortcut to Stalker Gamma bottle
+    1) Run Command > Browse > gamma/gamma/ModOrganizer.exe > Save Command As Launcher
+
+This script:
+
+1. Creates the Crossover bottle "Stalker GAMMA"
+2. Sets D3DMetal as the graphics backend and enables MSync
+3. Installs `d3dcompiler_43 d3dcompiler_47 d3dx10 d3dx11_43 d3dx9 vcrun2022` dependencies into the bottle via winetricks
+4. Opens Crossover
 
 
 
