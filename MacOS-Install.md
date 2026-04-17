@@ -41,6 +41,7 @@ After following [Prerequisites](#Prerequisites) section:
 3. Configure bottle to use D3DMetal or DXVK
 4. Configure bottle to run gamma/gamma/ModOrganizer.exe
 5. Install winetricks dependencies in bottle
+    - corefonts
     - d3dcompiler_43
     - d3dcompiler_47
     - d3dx10
