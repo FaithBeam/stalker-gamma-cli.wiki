@@ -13,7 +13,7 @@
     ```
 5. Full Install
     ```powershell
-    .\stalker-gamma.exe full-install
+    .\stalker-gamma.exe full-install --add-folders-to-win-defender-exclusion --enable-long-paths
     ```
 6. Run gamma/ModOrganizer.exe
 
@@ -30,5 +30,5 @@ stalker-gamma config create `
    --gamma gamma/gamma `
    --cache gamma/cache `
    --download-threads 2
-stalker-gamma full-install
+stalker-gamma full-install --add-folders-to-win-defender-exclusion --enable-long-paths
 ```
