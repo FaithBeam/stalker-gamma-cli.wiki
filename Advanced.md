@@ -15,6 +15,17 @@ stalker-gamma full-install --preserve-user-settings
 stalker-gamma update apply --preserve-user-settings
 ```
 
+## Preserve MCM Settings
+
+This allows you to save your MCM settings between updates
+
+Switch: `--preserve-mcm-settings`
+
+Commands:
+  - `full-install`
+  - `update apply`
+
+
 ## Download Threads
 
 Download Threads = number of concurrent downloads and extracts
