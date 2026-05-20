@@ -56,3 +56,7 @@ After following [Prerequisites](#Prerequisites) section:
 - Crossover and Heroic methods were listed previously but new versions of Crossover do not work with [Multithreaded exes](https://github.com/themrdemonized/xray-monolith)
   - Crossover 24 is the last version that works, but CX 24 doesn't have GPTK3
   - I don't feel like maintaining the Heroic method so off it goes
+
+## Missing Red Dot Sights
+
+If your red dot sights are missing while using D3DMetal, add this mod to the end of ModOrganizer which should restore your red dot sights. Thanks to @elseformed on the stalker gamma discord. https://gofile.io/d/NibTrF
