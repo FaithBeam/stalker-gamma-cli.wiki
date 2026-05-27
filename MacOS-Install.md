@@ -59,4 +59,5 @@ After following [Prerequisites](#Prerequisites) section:
 
 ## Missing Red Dot Sights
 
-If your red dot sights are missing while using D3DMetal, add this mod to the end of ModOrganizer which should restore your red dot sights. Thanks to @elseformed on the stalker gamma discord. https://gofile.io/d/NibTrF
+If your red dot sights are missing while using D3DMetal, add this mod to the end of ModOrganizer which should restore your red dot sights. 
+[D3DMetal DXMT Reflex Reticle Fix v2.7z](https://github.com/elseform/stalker-gamma-macos/releases/tag/d3dmetal-dxmt-reflex-reticle-fix-v2)
