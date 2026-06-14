@@ -60,4 +60,4 @@ After following [Prerequisites](#Prerequisites) section:
 ## Missing Red Dot Sights
 
 If your red dot sights are missing while using D3DMetal, add this mod to the end of ModOrganizer which should restore your red dot sights. 
-[D3DMetal DXMT Reflex Reticle Fix v2.7z](https://github.com/elseform/gamma-macos-tool/releases/download/v0.6/D3DMetal.DXMT.Reflex.Reticle.Fix.v2.7z)
+[D3DMetal DXMT Reflex Reticle Fix.7z](https://github.com/elseform/gamma-mods/releases/latest/download/D3DMetal%20DXMT%20Reflex%20Reticle%20Fix%20-%20elseform.7z)
