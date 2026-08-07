@@ -57,7 +57,7 @@ After following [Prerequisites](#Prerequisites) section:
   - Crossover 24 is the last version that works, but CX 24 doesn't have GPTK3
   - I don't feel like maintaining the Heroic method so off it goes
 
-## Missing Red Dot Sights
+## Missing Red Dot Sights / Misc broken shaders
 
-If your red dot sights are missing while using D3DMetal, add this mod to the end of ModOrganizer which should restore your red dot sights. 
-[D3DMetal DXMT Scopes & Reflex Reticles Fix](https://github.com/elseform/gamma-mods/releases/tag/v2026.06.25)
+If your red dot sights are missing while using D3DMetal, add corresponding mod to the end of ModOrganizer which should restore your red dot sights. 
+[D3DMetal Fixes](https://github.com/elseform/gamma-mods/releases/latest)
