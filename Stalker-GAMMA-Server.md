@@ -19,14 +19,7 @@ If you leave the switch out, the CLI works the same as before and doesn't use th
 
 Download the server build for your platform from the [Releases](../releases) page:
 
-| Platform | File |
-| --- | --- |
-| Windows x64 | `stalker-gamma-server+win.x64.zip` |
-| Windows ARM64 | `stalker-gamma-server+win.arm64.zip` |
-| Linux x64 | `stalker-gamma-server+linux.x64.AppImage` |
-| Linux ARM64 | `stalker-gamma-server+linux.arm64.AppImage` |
-| macOS Intel | `stalker-gamma-server+mac.x64.tar.gz` |
-| macOS Apple Silicon | `stalker-gamma-server+mac.arm64.tar.gz` |
+`stalker-gamma-server+{OS}.{ARCH}.{EXT}`
 
 ## 2. Start the server
 
