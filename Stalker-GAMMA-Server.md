@@ -64,7 +64,7 @@ curl http://localhost:5000/readyz
 - `Healthy` means it's ready.
 - `Unhealthy` (HTTP 503) means it's still starting, or Docker isn't running.
 
-You don't have to wait for it to be ready before starting the install. The CLI waits for the server on its own.
+You don't have to wait for it to be ready before starting the install. The CLI waits for the server on its own if you provided `--stalker-gamma-server-url`.
 
 If the browser stops responding, the server restarts the container automatically.
 
