@@ -1,4 +1,4 @@
-# Stalker GAMMA Server (`--stalker-gamma-server-url`)
+`--stalker-gamma-server-url`
 
 > **Experimental.** This feature may change or be removed in future releases.
 
