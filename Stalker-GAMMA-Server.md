@@ -12,7 +12,7 @@ If you leave the switch out, the CLI works the same as before and doesn't use th
 
 ## Requirements
 
-- **Docker** must be installed and running [(Docker Desktop)](https://www.docker.com/products/docker-desktop/)
+- **Docker** must be installed and running ([Docker Desktop](https://www.docker.com/products/docker-desktop/))
 
 ## 1. Download the server
 
