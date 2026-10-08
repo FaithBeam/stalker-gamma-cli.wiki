@@ -37,12 +37,14 @@ chmod +x stalker-gamma-server+linux.x64.AppImage
 ./stalker-gamma-server+linux.x64.AppImage
 ```
 
-**macOS** (extract the tarball first):
+**macOS**:
 
 ```bash
-mkdir stalker-gamma-server && tar -xzf stalker-gamma-server+mac.arm64.tar.gz -C stalker-gamma-server
-cd stalker-gamma-server
-./stalker-gamma-server
+brew tap FaithBeam/stalker-gamma
+brew install --cask stalker-gamma
+brew install --cask stalker-gamma-server
+
+stalker-gamma-server
 ```
 
 ### Check that it's ready
