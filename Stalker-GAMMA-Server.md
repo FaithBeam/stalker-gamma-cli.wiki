@@ -88,3 +88,8 @@ When the install finishes, stop the server with `Ctrl+C`. This also removes its 
 ## API docs
 
 The server has interactive API docs at `http://localhost:5000/scalar`. You only need these if you want to call the server directly.
+
+## FAQ
+
+- Why docker solution?
+  - Per OS solution is too much of a pain
