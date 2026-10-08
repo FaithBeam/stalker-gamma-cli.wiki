@@ -72,7 +72,7 @@ stalker-gamma-cli full-install --stalker-gamma-server-url http://localhost:5000
 The `update` command accepts the same switch:
 
 ```bash
-stalker-gamma-cli update --stalker-gamma-server-url http://localhost:5000
+stalker-gamma-cli update apply --stalker-gamma-server-url http://localhost:5000
 ```
 
 When the install finishes, stop the server with `Ctrl+C`. This also removes its Docker container.
