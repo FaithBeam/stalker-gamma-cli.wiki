@@ -6,7 +6,7 @@
 
 ModDB sometimes puts its pages behind a Cloudflare challenge, which makes addon downloads fail during `full-install` or `update apply`.
 
-`stalker-gamma-server` is a small local web server that loads ModDB pages in a real (headless) [Camoufox](https://camoufox.com/) browser and solves the Cloudflare challenge when one appears. If you pass `--stalker-gamma-server-url`, the CLI sends its ModDB page requests through this server instead of fetching them directly. The addon files themselves still download straight to your machine.
+`stalker-gamma-server` is a small local web server that loads ModDB pages in a real (headless) [Camoufox](https://camoufox.com/) browser and solves the Cloudflare challenge when one appears. If you pass `--stalker-gamma-server-url "http://localhost:5000"`, the CLI sends its ModDB page requests through this server instead of fetching them directly. The addon files themselves still download straight to your machine.
 
 If you leave the switch out, the CLI works the same as before and doesn't use the server.
 
