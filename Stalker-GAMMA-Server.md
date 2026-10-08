@@ -41,9 +41,7 @@ chmod +x stalker-gamma-server+linux.x64.AppImage
 
 ```bash
 brew tap FaithBeam/stalker-gamma
-brew install --cask stalker-gamma
 brew install --cask stalker-gamma-server
-
 stalker-gamma-server
 ```
 
