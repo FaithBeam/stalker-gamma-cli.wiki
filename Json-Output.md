@@ -1,34 +1,55 @@
-## JSON output (`--json`)
-
 With `--json`, the CLI writes **newline-delimited JSON (NDJSON)** to stdout: one JSON object per line. Property names are camelCase, and every object has a `type` field that says which kind of message it is.
 
-| `type`               | When                                                     | Fields                                                                                                                                                                       |
-| -------------------- | -------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `log`                | Any log message at Information or above                  | `timestamp`, `level`, `message`, `exception?`                                                                                                                                |
-| `progress`           | Sampled progress for each addon (every 250ms by default) | `name`, `operation` (`Download`, `Extract`, `Expand`, `CheckMd5`, `Skipped`), `progress` (0.0–1.0), `complete`, `total`, `url`, `archiveName`, `downloadPath`, `extractPath` |
-| `updates`            | `update check` only, once                                | `count`, `updates[]` (`status`: `Added`/`Modified`/`Removed`, `addonName?`, `oldZipName?`, `newZipName?`)                                                                    |
-| `checksum`           | `anomaly check` only, one per file as it's checked       | `path`, `status` (`Ok`, `Corrupt`, `NotFound`), `complete`, `total`                                                                                                          |
-| `prune`              | `cache prune check` and `cache prune apply`, once        | `count`, `totalBytes`, `archives[]` (`path`, `sizeBytes`, `lastWriteTime`)                                                                                                   |
-| `profile`            | `config`, `config info` and `config set`, once           | `settingsPath`, `profile` (every profile setting; see below)                                                                                                                 |
-| `profiles`           | `config list`, `create`, `delete` and `use`, once        | `profiles[]` (`name`, `active`)                                                                                                                                              |
-| `mo2SelectedProfile` | `mo2 config get/set selected-profile`, once              | `profile`                                                                                                                                                                    |
-| `mo2Profiles`        | `mo2 profiles list`, once                                | `profiles[]` (profile names)                                                                                                                                                 |
-| `mods`               | `mo2 profile list mods`, once                            | `profile`, `mods[]` (`name`, `status`: `Enabled`/`Disabled`)                                                                                                                 |
-| `mod`                | `mo2 mod status`, `enable` and `disable`, once           | `profile`, `name`, `status` (`Enabled`/`Disabled`)                                                                                                                           |
-| `logsFolder`         | `debug logs`, once                                       | `path`                                                                                                                                                                       |
-| `hashProgress`       | `debug hash-install`, at most once a second              | `progress` (0.0–1.0)                                                                                                                                                         |
-| `hashArchive`        | `debug hash-install`, once when finished                 | `path`, `hashType`                                                                                                                                                           |
-| `result`             | Always the last line                                     | `command`, `success`, `exitCode`, `error?`                                                                                                                                   |
+| `type`               | When                                                     | Fields                                                                                                                                                                                                                                                                                                             |
+| -------------------- | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `log`                | Any log message at Information or above                  | `timestamp`, `level`, `message`, `exception?`                                                                                                                                                                                                                                                                      |
+| `progress`           | Sampled progress for each addon (every 250ms by default) | `name`, `operation` (`Download`, `Extract`, `Expand`, `CheckMd5`, `Skipped`), `progress` (0.0–1.0, or `null` when a download's size is unknown), `bytesDownloaded?`, `totalBytes?` (downloads only; `totalBytes` is `null` when unknown), `complete`, `total`, `url`, `archiveName`, `downloadPath`, `extractPath` |
+| `updates`            | `update check` only, once                                | `count`, `updates[]` (`status`: `Added`/`Modified`/`Removed`, `addonName?`, `oldZipName?`, `newZipName?`)                                                                                                                                                                                                          |
+| `checksum`           | `anomaly check` only, one per file as it's checked       | `path`, `status` (`Ok`, `Corrupt`, `NotFound`), `complete`, `total`                                                                                                                                                                                                                                                |
+| `prune`              | `cache prune check` and `cache prune apply`, once        | `count`, `totalBytes`, `archives[]` (`path`, `sizeBytes`, `lastWriteTime`)                                                                                                                                                                                                                                         |
+| `profile`            | `config`, `config info` and `config set`, once           | `settingsPath`, `profile` (every profile setting; see below)                                                                                                                                                                                                                                                       |
+| `profiles`           | `config list`, `create`, `delete` and `use`, once        | `profiles[]` (`name`, `active`)                                                                                                                                                                                                                                                                                    |
+| `mo2SelectedProfile` | `mo2 config get/set selected-profile`, once              | `profile`                                                                                                                                                                                                                                                                                                          |
+| `mo2Profiles`        | `mo2 profiles list`, once                                | `profiles[]` (profile names)                                                                                                                                                                                                                                                                                       |
+| `mods`               | `mo2 profile list mods`, once                            | `profile`, `mods[]` (`name`, `status`: `Enabled`/`Disabled`)                                                                                                                                                                                                                                                       |
+| `mod`                | `mo2 mod status`, `enable` and `disable`, once           | `profile`, `name`, `status` (`Enabled`/`Disabled`)                                                                                                                                                                                                                                                                 |
+| `logsFolder`         | `debug logs`, once                                       | `path`                                                                                                                                                                                                                                                                                                             |
+| `hashProgress`       | `debug hash-install`, at most once a second              | `progress` (0.0–1.0)                                                                                                                                                                                                                                                                                               |
+| `hashArchive`        | `debug hash-install`, once when finished                 | `path`, `hashType`                                                                                                                                                                                                                                                                                                 |
+| `result`             | Always the last line                                     | `command`, `success`, `exitCode`, `error?`                                                                                                                                                                                                                                                                         |
 
 `command` in the `result` line is the command you ran, for example `full-install`, `anomaly check`, `config use`, `mo2 mod enable` or `debug hash-install`. Running `config` with no subcommand reports `config`.
 
 ```json
 {"type":"log","timestamp":"2026-10-24T12:00:00-05:00","level":"Information","message":"Starting install"}
-{"type":"progress","name":"Some Addon","operation":"Download","progress":0.42,"complete":3,"total":120,"url":"https://...","archiveName":"addon.7z","downloadPath":"...","extractPath":"..."}
+{"type":"progress","name":"Some Addon","operation":"Download","progress":0.42,"bytesDownloaded":4404019,"totalBytes":10485760,"complete":3,"total":120,"url":"https://...","archiveName":"addon.7z","downloadPath":"...","extractPath":"..."}
 {"type":"result","command":"full-install","success":true,"exitCode":0,"error":null}
 ```
 
 Strings follow standard JSON escaping, so some characters come out as escape sequences (for example `'` becomes `\u0027`). Any JSON parser decodes them.
+
+### Download progress
+
+Some servers don't report a download's size. GitHub archive zips are one example: they're generated on the fly, so there's no `Content-Length`. For those downloads, `progress` and `totalBytes` are `null`, and only `bytesDownloaded` grows. Show an indeterminate progress bar with the byte count instead of a percentage. Every download still finishes with a final update where `progress` is `1` and `totalBytes` equals `bytesDownloaded`.
+
+```json
+{
+  "type": "progress",
+  "name": "MagsRedux",
+  "operation": "Download",
+  "progress": null,
+  "bytesDownloaded": 12998,
+  "totalBytes": null,
+  "complete": 40,
+  "total": 120,
+  "url": "https://github.com/...",
+  "archiveName": "...",
+  "downloadPath": "...",
+  "extractPath": "..."
+}
+```
+
+`bytesDownloaded` and `totalBytes` are only set when `operation` is `Download`. For `Extract`, `CheckMd5` and the other operations, they're `null` and `progress` is always a number.
 
 ### `anomaly check` output
 
@@ -129,18 +150,14 @@ Strings follow standard JSON escaping, so some characters come out as escape seq
 3. Ignore any line that isn't valid JSON or has a `type` you don't recognize. Errors that happen before logging is set up (missing dependencies or no active profile) may not be JSON, and skipping unknown types keeps your parser working with newer CLI versions.
 4. Use the `result` message (or the process exit code) to decide whether the command succeeded.
 
-### Python example (`stalker-gamma full-install --json`)
+### Python example
 
 ```python
 import json
 import subprocess
-from pathlib import Path
-
-SCRIPT_DIR = Path(__file__).resolve().parent
-executable_path = SCRIPT_DIR / "stalker-gamma"
 
 proc = subprocess.Popen(
-    [executable_path, "full-install", "--json"],
+    ["stalker-gamma", "full-install", "--json"],
     stdout=subprocess.PIPE,
     text=True,
     bufsize=1,  # line-buffered
@@ -156,15 +173,21 @@ for line in proc.stdout:
         case "log":
             print(f"[{msg['level']}] {msg['message']}")
         case "progress":
+            if msg["progress"] is not None:
+                amount = f"{msg['progress']:.0%}"
+            else:
+                # download size unknown: show bytes instead of a percentage
+                amount = f"{(msg.get('bytesDownloaded') or 0) / 1024 / 1024:.1f} MB"
             print(
                 f"{msg['name']} | {msg['operation']} | "
-                f"{msg['progress']:.2%} | [{msg['complete']}/{msg['total']}]"
+                f"{amount} | [{msg['complete']}/{msg['total']}]"
             )
         case "updates":
             for u in msg["updates"]:
                 print(f"{u['status']}: {u.get('addonName')} | {u.get('oldZipName')} -> {u.get('newZipName')}")
         case "checksum":
-            print(msg["path"], msg["status"])
+            if msg["status"] != "Ok":
+                print(msg["path"], msg["status"])
         case "prune":
             print(f"{msg['count']} archive(s), {msg['totalBytes'] / 1024 / 1024:.0f} MB")
             for a in msg["archives"]:
@@ -187,7 +210,7 @@ for line in proc.stdout:
         case "logsFolder":
             print(f"Logs: {msg['path']}")
         case "hashProgress":
-            print(f"Hashing {msg['progress']:.2%}")
+            print(f"Hashing {msg['progress']:.0%}")
         case "hashArchive":
             print(f"Hashes ({msg['hashType']}) written to {msg['path']}")
         case "result":
