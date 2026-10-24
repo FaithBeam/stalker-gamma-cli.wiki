@@ -129,7 +129,7 @@ Strings follow standard JSON escaping, so some characters come out as escape seq
 3. Ignore any line that isn't valid JSON or has a `type` you don't recognize. Errors that happen before logging is set up (missing dependencies or no active profile) may not be JSON, and skipping unknown types keeps your parser working with newer CLI versions.
 4. Use the `result` message (or the process exit code) to decide whether the command succeeded.
 
-### Python example
+### Python example (`stalker-gamma full-install --json`)
 
 ```python
 import json
