@@ -1,36 +1,5 @@
 ## JSON output (`--json`)
 
-These commands take a `--json` flag:
-
-| Command                           | Extra messages                | Exits with 1 when                                                                                                    |
-| --------------------------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| `full-install`                    | `progress`                    | the install fails                                                                                                    |
-| `update check`                    | `updates`                     | the check fails                                                                                                      |
-| `update apply`                    | `progress`                    | the update fails                                                                                                     |
-| `anomaly install`                 | `progress`                    | the install fails                                                                                                    |
-| `anomaly check`                   | `checksum`                    | any file is corrupt or missing, or the Anomaly folder, `tools` folder or `checksums.md5` is missing                  |
-| `cache prune check`               | `prune`                       | the check fails                                                                                                      |
-| `cache prune apply`               | `prune`                       | pruning fails                                                                                                        |
-| `config`                          | `profile`                     | there's no active profile                                                                                            |
-| `config info`                     | `profile`                     | there's no active profile                                                                                            |
-| `config set`                      | `profile`                     | there's no active profile, or the setting is unknown or the value is invalid                                         |
-| `config list`                     | `profiles`                    | reading the profiles fails                                                                                           |
-| `config create`                   | `profiles`                    | creating or saving the profile fails                                                                                 |
-| `config delete`                   | `profiles`                    | the profile isn't found, or saving fails                                                                             |
-| `config use`                      | `profiles`                    | the profile isn't found, or saving fails                                                                             |
-| `mo2 config get selected-profile` | `mo2SelectedProfile`          | `ModOrganizer.ini` is missing or has no selected profile                                                             |
-| `mo2 config set selected-profile` | `mo2SelectedProfile`          | `ModOrganizer.ini` is missing, or the profile doesn't exist (writes `mo2Profiles` with the available profiles first) |
-| `mo2 profiles list`               | `mo2Profiles`                 | the profiles folder is missing                                                                                       |
-| `mo2 profile list mods`           | `mods`                        | the profile or its `modlist.txt` is missing                                                                          |
-| `mo2 profile delete`              | none                          | the profile folder is missing                                                                                        |
-| `mo2 mod status`                  | `mod`                         | the mod isn't in the active MO2 profile                                                                              |
-| `mo2 mod enable`                  | `mod`                         | the mod isn't in the active MO2 profile                                                                              |
-| `mo2 mod disable`                 | `mod`                         | the mod isn't in the active MO2 profile                                                                              |
-| `mo2 mod delete`                  | none                          | the mod isn't in the active MO2 profile                                                                              |
-| `gog fix-install`                 | none                          | `ModOrganizer.ini`, `path.txt` or `path.ini` is missing                                                              |
-| `debug logs`                      | `logsFolder`                  | the logs folder can't be created                                                                                     |
-| `debug hash-install`              | `hashProgress`, `hashArchive` | hashing or writing the archive fails                                                                                 |
-
 With `--json`, the CLI writes **newline-delimited JSON (NDJSON)** to stdout: one JSON object per line. Property names are camelCase, and every object has a `type` field that says which kind of message it is.
 
 | `type`               | When                                                     | Fields                                                                                                                                                                       |
