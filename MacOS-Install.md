@@ -60,4 +60,4 @@ After following [Prerequisites](#Prerequisites) section:
 ## Missing Red Dot Sights / Misc broken shaders
 
 If your red dot sights are missing while using D3DMetal, add corresponding mod to the end of ModOrganizer which should restore your red dot sights. 
-[D3DMetal Fixes](https://github.com/elseform/gamma-mods/releases/latest)
+
