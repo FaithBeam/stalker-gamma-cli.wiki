@@ -63,4 +63,4 @@ After following [Prerequisites](#Prerequisites) section:
 
 If your red dot sights are missing while using D3DMetal, add corresponding mod to the end of ModOrganizer which should restore your red dot sights.
 
-[D3DMetal DXMT Reflex Reticle Fix v2.7z](https://raw.githubusercontent.com/wiki/FaithBeam/https://github.com/FaithBeam/stalker-gamma-cli.wiki/resources/D3DMetal DXMT Reflex Reticle Fix v2.7z)
+[D3DMetal DXMT Reflex Reticle Fix v2.7z](https://raw.githubusercontent.com/wiki/FaithBeam/stalker-gamma-cli.wiki/resources/D3DMetal%20DXMT%20Reflex%20Reticle%20Fix%20v2.7z)
