@@ -1,3 +1,5 @@
+Every command accepts `--json` (see [Commands](Commands)). It's meant for GUI wrappers and scripts that drive the CLI.
+
 With `--json`, the CLI writes **newline-delimited JSON (NDJSON)** to stdout: one JSON object per line. Property names are camelCase, and every object has a `type` field that says which kind of message it is.
 
 | `type`               | When                                                     | Fields                                                                                                                                                                                                                                                                                                             |

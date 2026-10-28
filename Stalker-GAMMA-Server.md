@@ -65,13 +65,13 @@ If the browser stops responding, the server restarts the container automatically
 In a second terminal, pass the server URL to `full-install`:
 
 ```bash
-stalker-gamma-cli full-install --stalker-gamma-server-url http://localhost:5000
+stalker-gamma full-install --stalker-gamma-server-url http://localhost:5000
 ```
 
 The `update apply` command accepts the same switch:
 
 ```bash
-stalker-gamma-cli update apply --stalker-gamma-server-url http://localhost:5000
+stalker-gamma update apply --stalker-gamma-server-url http://localhost:5000
 ```
 
 When the install finishes, stop the server with `Ctrl+C`. This also removes its Docker container.
