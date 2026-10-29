@@ -39,6 +39,30 @@ Solution:
 1) Delete `/home/YOURUSERNAME/gamma/cache/<GIT_REPO_NAME>.git`
 2) Run `full-install`
 
+## GitHub Repo Downloads Are Slow
+
+If cloning the GAMMA git repos from GitHub is slow, download them as tar files instead:
+
+- [Stalker_GAMMA.git.tar](https://files.faith-beam.com/gitrepos/Stalker_GAMMA.git.tar)
+- [gamma_large_files_v2.git.tar](https://files.faith-beam.com/gitrepos/gamma_large_files_v2.git.tar)
+- [gamma_setup.git.tar](https://files.faith-beam.com/gitrepos/gamma_setup.git.tar)
+- [teivaz_anomaly_gunslinger.git.tar](https://files.faith-beam.com/gitrepos/teivaz_anomaly_gunslinger.git.tar)
+
+Each tar contains a single `<GIT_REPO_NAME>.git` folder. If a partial copy of that folder is already in your cache, delete it first. Then extract every tar into your cache folder (`stalker-gamma config info` shows where it is):
+
+```bash
+tar -xf Stalker_GAMMA.git.tar -C /path/to/gamma/cache
+tar -xf gamma_large_files_v2.git.tar -C /path/to/gamma/cache
+tar -xf gamma_setup.git.tar -C /path/to/gamma/cache
+tar -xf teivaz_anomaly_gunslinger.git.tar -C /path/to/gamma/cache
+```
+
+Your cache should now contain `Stalker_GAMMA.git`, `gamma_large_files_v2.git`, `gamma_setup.git` and `teivaz_anomaly_gunslinger.git`. Then run:
+
+```bash
+stalker-gamma full-install
+```
+
 ## ModDB Downloads Fail (Cloudflare)
 
 If addon downloads from ModDB fail because of a Cloudflare challenge, use the experimental [Stalker GAMMA Server](Stalker-GAMMA-Server).
