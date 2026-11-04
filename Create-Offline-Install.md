@@ -1,4 +1,4 @@
-You can create your own cache backup that can be installed completely offline. See [Offline Install](Offline-Install) for how to install from it.
+You can create your own cache backup that can be installed completely offline. See [Offline Install](Offline-Install) for how to install from it with `full-install --offline-archive-path`.
 
 ## Prerequisites
 

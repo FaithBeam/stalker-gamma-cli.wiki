@@ -32,9 +32,9 @@ stalker-gamma full-install
 | `--stalker-gamma-server-url <url>` | Send ModDB page requests through the [Stalker GAMMA Server](Stalker-GAMMA-Server) (experimental). |
 | `--skip-github-downloads` | Don't re-download GitHub addons. They still download if the archive isn't in your cache. |
 | `--skip-extract-on-hash-match` | Skip extracting archives whose MD5 hash matches. |
-| `--offline` | Install from your cache without downloading. Combine with `--mod-pack-maker-path` and `--mod-list-path` to stay fully offline. See [Offline Install](Offline-Install). |
-| `--mod-pack-maker-path <path>` | Local `modpack_maker_list.txt` for offline installs. |
-| `--mod-list-path <path>` | Local `modlist.txt` for offline installs. |
+| `--offline-archive-path <path>` | Extract an offline cache tar archive to your cache folder, then install offline with the `modpack_maker_list.txt` and `modlist.txt` inside it. Nothing is downloaded. See [Offline Install](Offline-Install). |
+| `--mod-pack-maker-path <path>` | Install this `modpack_maker_list.txt` instead of downloading the latest one. Overrides the one in `--offline-archive-path`. |
+| `--mod-list-path <path>` | Install this `modlist.txt` instead of downloading the latest one. Overrides the one in `--offline-archive-path`. |
 | `--add-folders-to-win-defender-exclusion` | (Windows) Add the anomaly, gamma and cache folders to the Windows Defender exclusion list. |
 | `--enable-long-paths` | (Windows) Enable long path support. |
 | `--verbose` | More detailed logging. |
