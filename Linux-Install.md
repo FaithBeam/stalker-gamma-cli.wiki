@@ -1,9 +1,8 @@
 ## Prerequisites
 
-- unzip
 - fuse2
 
-Refer to your package manager for how to install these. unzip is very likely already installed; fuse2 may not be.
+Refer to your package manager for how to install it.
 
 ## Install the CLI
 
