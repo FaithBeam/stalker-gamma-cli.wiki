@@ -77,7 +77,7 @@ make build VERSION=1.41.0 ARCH=arm64      # ARCH defaults to arm64
 make archive ARCH=arm64                   # optional: package the .tar.gz files
 ```
 
-On Linux and macOS, `make build` stops if `build/` already exists from an earlier build. Run `make clean` first.
+On Linux and macOS, `make build` does nothing if `build/` already exists from an earlier build (make prints ``'build' is up to date``). Run `make clean` first to rebuild.
 
 ## Output
 
