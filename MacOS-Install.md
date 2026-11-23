@@ -63,6 +63,20 @@ After completing the steps above:
 
 The [FSR 1 addon](FSR-Upscaling) works with D3DMetal. Play at a lower resolution and let FSR upscale it to your display.
 
+### Frame Generation
+
+[lsfg-metal](https://github.com/FaithBeam/lsfg-metal) brings Lossless Scaling frame generation to macOS. It works with D3DMetal, DXMT and DXVK in a Sikarugir bottle, and GAMMA has been tested with it at 60 → 120 fps (2x) at 1080p.
+
+You need your own copy of [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/) from Steam, because lsfg-metal uses its `Lossless.dll`.
+
+```bash
+brew install FaithBeam/lsfg-metal/lsfg-metal
+lsfg-metal-cli find-dll
+lsfg-metal-sikarugir -m 2 ~/Applications/Sikarugir/GAMMA.app
+```
+
+Replace `GAMMA.app` with the name of your bottle. `-m 2` doubles your frame rate and ignores the config file. Frame generation adds some input latency. See the [lsfg-metal README](https://github.com/FaithBeam/lsfg-metal#readme) for configuration and troubleshooting.
+
 ## Updating
 
 ```bash
