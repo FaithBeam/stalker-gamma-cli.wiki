@@ -75,7 +75,15 @@ lsfg-metal-cli find-dll
 lsfg-metal-sikarugir -m 2 ~/Applications/Sikarugir/GAMMA.app
 ```
 
-Replace `GAMMA.app` with the name of your bottle. `-m 2` doubles your frame rate and ignores the config file. Frame generation adds some input latency. See the [lsfg-metal README](https://github.com/FaithBeam/lsfg-metal#readme) for configuration and troubleshooting.
+Replace `GAMMA.app` with the name of your bottle. `-m 2` doubles your frame rate and ignores the config file. Frame generation adds some input latency.
+
+Limit the frame rate in GAMMA's settings to your target frame rate divided by the multiplier. For example, to reach 120 fps with `-m 2`, limit GAMMA to 60 fps.
+
+| Target | `-m 2` | `-m 3` | `-m 4` |
+| --- | --- | --- | --- |
+| 120 fps | 60 fps | 40 fps | 30 fps |
+
+See the [lsfg-metal README](https://github.com/FaithBeam/lsfg-metal#readme) for configuration and troubleshooting.
 
 ## Updating
 
