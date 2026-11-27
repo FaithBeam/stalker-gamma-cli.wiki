@@ -21,12 +21,12 @@ It isn't part of GAMMA, and the CLI doesn't install it. You add it to Mod Organi
 
 AMD's FSR 1 quality modes, as a fraction of your display resolution:
 
-| Mode | Scale | 1920×1080 | 2560×1440 |
-| --- | --- | --- | --- |
-| Ultra Quality | 77% | 1477×831 | 1970×1108 |
-| Quality | 67% | 1280×720 | 1706×960 |
-| Balanced | 59% | 1129×635 | 1506×847 |
-| Performance | 50% | 960×540 | 1280×720 |
+| Mode | Scale | 1920×1080 | 2560×1440 | 3840×2160 |
+| --- | --- | --- | --- | --- |
+| Ultra Quality | 77% | 1477×831 | 1970×1108 | 2954×1662 |
+| Quality | 67% | 1280×720 | 1706×960 | 2560×1440 |
+| Balanced | 59% | 1129×635 | 1506×847 | 2259×1270 |
+| Performance | 50% | 960×540 | 1280×720 | 1920×1080 |
 
 You can only pick resolutions in the game's list, so choose the closest one.
 
