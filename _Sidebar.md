@@ -13,7 +13,6 @@
 - [Anomaly Mirror](Anomaly-Mirror)
 - [Stalker GAMMA Server](Stalker-GAMMA-Server)
 - [FSR Upscaling](FSR-Upscaling)
-- [Steam Deck / Potato Mode](FPS-Config-|-Steam-Deck-|-Potato-Mode-Modlist)
 
 **Help**
 - [Troubleshooting](Troubleshooting)

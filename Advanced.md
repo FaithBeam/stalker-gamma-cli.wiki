@@ -109,7 +109,7 @@ stalker-gamma config set StalkerGammaRepoBranch <commit-sha>
 stalker-gamma config set GammaSetupRepoUrl https://github.com/<you>/gamma_setup
 ```
 
-To use a different addon list, such as the [Steam Deck / Potato Mode](FPS-Config-|-Steam-Deck-|-Potato-Mode-Modlist) lists, set `ModListUrl` and `ModPackMakerUrl`, or pass `--mod-list-url` and `--mod-pack-maker-url` to `config create`.
+To use a different addon list, set `ModListUrl` and `ModPackMakerUrl`, or pass `--mod-list-url` and `--mod-pack-maker-url` to `config create`.
 
 ## Minimal Install
 

@@ -18,7 +18,6 @@ A full install needs about **150 GB** of free space (about 100 GB with [`--minim
 - [Stalker GAMMA Server](Stalker-GAMMA-Server): get past ModDB's Cloudflare challenge (experimental)
 - [Offline Install](Offline-Install) / [Create Offline Install](Create-Offline-Install)
 - [FSR Upscaling](FSR-Upscaling): optional AMD FSR 1 addon for more FPS at a lower resolution
-- [FPS Config | Steam Deck | Potato Mode Modlist](FPS-Config-|-Steam-Deck-|-Potato-Mode-Modlist)
 
 ## Something went wrong?
 

@@ -37,7 +37,7 @@ With MCM: **Mod Configuration Menu > FSR 1 Upscaling**. There you can turn FSR o
 ## Limitations
 
 - The first main menu after launching the game isn't upscaled. FSR starts once a save loads.
-- DX8, DX9 and DX10 renderers aren't supported, so it doesn't work with the [Steam Deck / Potato Mode](FPS-Config-|-Steam-Deck-|-Potato-Mode-Modlist) DX8/DX9 setups.
+- DX8, DX9 and DX10 renderers aren't supported.
 - ReShade is untested with it.
 
 See the [addon's README](https://github.com/FaithBeam/stalker-anomaly-fsr#readme) for the full details, how to check that it's working, and how to build it.
