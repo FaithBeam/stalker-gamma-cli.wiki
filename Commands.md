@@ -30,6 +30,8 @@ stalker-gamma full-install
 | `--minimal` | Delete cache archives after extracting. About 100 GB instead of 150 GB, but installs are more likely to fail and updates are much slower. |
 | `--use-anomaly-mirror` | Download Anomaly from the faith-beam.com mirror, which extracts about 9× faster. See [Anomaly Mirror](Anomaly-Mirror). |
 | `--stalker-gamma-server-url <url>` | Send ModDB page requests through the [Stalker GAMMA Server](Stalker-GAMMA-Server) (experimental). |
+| `--cf-cookie <cookie>` | The `cf_clearance` cookie from a browser that passed ModDB's Cloudflare challenge. Needs `--user-agent`. Defaults to the `STALKER_GAMMA_CF_COOKIE` environment variable. See [Cloudflare Turnstile](Cloudflare-Turnstile). |
+| `--user-agent <user-agent>` | The User-Agent of the browser the cookie is from (Chrome or Safari). Defaults to the `STALKER_GAMMA_USER_AGENT` environment variable. |
 | `--skip-github-downloads` | Don't re-download GitHub addons. They still download if the archive isn't in your cache. |
 | `--skip-extract-on-hash-match` | Skip extracting archives whose MD5 hash matches. |
 | `--offline-archive-path <path>` | Extract an offline cache tar archive to your cache folder, then install offline with the `modpack_maker_list.txt` and `modlist.txt` inside it. Nothing is downloaded. See [Offline Install](Offline-Install). |
@@ -63,6 +65,7 @@ stalker-gamma update apply
 | `--resume` | Continue a failed `update apply` from `resume.txt`. |
 | `--minimal` | Delete cache archives after extracting. |
 | `--stalker-gamma-server-url <url>` | Use the [Stalker GAMMA Server](Stalker-GAMMA-Server). |
+| `--cf-cookie <cookie>` / `--user-agent <user-agent>` | Your browser's Cloudflare clearance. See [Cloudflare Turnstile](Cloudflare-Turnstile). |
 | `--verbose` | More detailed logging. |
 | `--json` | NDJSON output. |
 
@@ -70,7 +73,7 @@ stalker-gamma update apply
 
 | Command | Description |
 | --- | --- |
-| `anomaly install` | Install only Stalker Anomaly. Accepts `--use-anomaly-mirror`, `--verbose` and `--json`. |
+| `anomaly install` | Install only Stalker Anomaly. Accepts `--use-anomaly-mirror`, `--cf-cookie` and `--user-agent` (see [Cloudflare Turnstile](Cloudflare-Turnstile)), `--verbose` and `--json`. |
 | `anomaly check` | Verify every Anomaly file against `checksums.md5` and report missing or corrupt files. |
 | `anomaly purge-shader-cache` | Delete `<anomaly>/appdata/shaders_cache`. Try this after graphics changes or visual glitches. |
 | `anomaly delete-reshade` | Delete ReShade files (`d3d9.dll`, `dxgi.dll`, `ReShade.ini`, `reshade-shaders/`, …) from `<anomaly>/bin`. |
