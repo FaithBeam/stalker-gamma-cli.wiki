@@ -44,7 +44,7 @@ If the install fails partway, rerun it with `--resume`. See [Troubleshooting](Tr
 
 ## WINEPREFIX
 
-- Runner: proton-ge-9-20
+- Runner: GE-Proton (latest)
 - Winetricks/Protontricks
     - d3dcompiler_43
     - d3dcompiler_47
