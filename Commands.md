@@ -31,7 +31,7 @@ stalker-gamma full-install
 | `--use-anomaly-mirror` | Download Anomaly from the faith-beam.com mirror, which extracts about 9× faster. See [Anomaly Mirror](Anomaly-Mirror). |
 | `--stalker-gamma-server-url <url>` | Send ModDB page requests through the [Stalker GAMMA Server](Stalker-GAMMA-Server) (experimental). |
 | `--cf-cookie <cookie>` | The `cf_clearance` cookie from a browser that passed ModDB's Cloudflare challenge. Needs `--user-agent`. Defaults to the `STALKER_GAMMA_CF_COOKIE` environment variable. See [Cloudflare Turnstile](Cloudflare-Turnstile). |
-| `--user-agent <user-agent>` | The User-Agent of the browser the cookie is from (Chrome or Safari). Defaults to the `STALKER_GAMMA_USER_AGENT` environment variable. |
+| `--user-agent <user-agent>` | The User-Agent of the browser the cookie is from (Chrome, Firefox or Safari). Defaults to the `STALKER_GAMMA_USER_AGENT` environment variable. |
 | `--skip-github-downloads` | Don't re-download GitHub addons. They still download if the archive isn't in your cache. |
 | `--skip-extract-on-hash-match` | Skip extracting archives whose MD5 hash matches. |
 | `--offline-archive-path <path>` | Extract an offline cache tar archive to your cache folder, then install offline with the `modpack_maker_list.txt` and `modlist.txt` inside it. Nothing is downloaded. See [Offline Install](Offline-Install). |

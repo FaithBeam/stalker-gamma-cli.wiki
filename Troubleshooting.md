@@ -65,7 +65,7 @@ stalker-gamma full-install
 
 ## ModDB Downloads Fail (Cloudflare)
 
-If an install fails with `Cloudflare challenge detected when retrieving: <url>`, pass the challenge in Chrome or Safari and give the CLI your browser's cookie and User-Agent. See [Cloudflare Turnstile](Cloudflare-Turnstile).
+If an install fails with `Cloudflare challenge detected when retrieving: <url>`, pass the challenge in Chrome, Firefox or Safari and give the CLI your browser's cookie and User-Agent. See [Cloudflare Turnstile](Cloudflare-Turnstile).
 
 You can also use the experimental [Stalker GAMMA Server](Stalker-GAMMA-Server), which passes it automatically.
 

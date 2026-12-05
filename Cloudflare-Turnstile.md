@@ -10,13 +10,13 @@ To get past it, pass the check in your own browser, then give the CLI that brows
 
 ## Requirements
 
-- **Chrome or Safari.** Other Chromium browsers (Edge, Brave, Opera, …) usually work too. Firefox doesn't.
+- **Chrome, Firefox or Safari.** Other Chromium browsers (Edge, Brave, Opera, …) usually work too. Firefox needs version 1.49.0 or later of the CLI.
 - **The same computer and network.** Cloudflare only accepts the cookie from the IP address that passed the check. If you use a VPN, have it on (or off) for both the browser and the CLI.
 - **Do it right before the install.** The cookie expires after a while. If the install fails partway through, get a new one and resume.
 
 ## 1. Pass the check in your browser
 
-Open the URL from the error message, for example `https://www.moddb.com/addons/start/223408/all`, in Chrome or Safari. Complete the check if one appears. It's fine if the download page or a download starts afterwards.
+Open the URL from the error message, for example `https://www.moddb.com/addons/start/223408/all`, in Chrome, Firefox or Safari. Complete the check if one appears. It's fine if the download page or a download starts afterwards.
 
 ## 2. Copy the cookie and User-Agent
 
@@ -34,6 +34,12 @@ Both values come from your browser's developer tools, with the ModDB tab open.
 3. **Cookie:** open the **Application** tab, then **Storage → Cookies → https://www.moddb.com**. Select the `cf_clearance` row. Its full value appears in the **Cookie Value** panel below the table; select it there and copy it. (The values are hidden in this screenshot. Yours will show the real ones.)
 
    ![Chrome's Application tab with the cf_clearance cookie of www.moddb.com selected](images/chrome-application-cf-clearance.png)
+
+### Firefox
+
+1. Open the developer tools: `F12` on Windows and Linux, `⌥⌘I` on macOS.
+2. **User-Agent:** in the **Console** tab, run `copy(navigator.userAgent)`. If Firefox won't let you paste into the console, type `allow pasting` and press Enter first, or type the command by hand.
+3. **Cookie:** open the **Storage** tab, then **Cookies → https://www.moddb.com**. Double-click the **Value** of `cf_clearance`, select all of it and copy it. It's also shown in full in the panel on the right when you select the row.
 
 ### Safari
 
@@ -97,20 +103,20 @@ Sending ModDB requests with your browser's Cloudflare clearance, impersonating c
 The CLI can only imitate certain browser versions. If yours is newer, or the closest one is for another operating system, it warns you:
 
 ```
-The nearest browser that can be impersonated is Chrome 152 on macOS, not your Chrome 158 on macOS. Cloudflare usually still accepts the clearance. If it doesn't, pass the challenge in Safari instead.
+The nearest browser that can be impersonated is Chrome 152 on macOS, not your Chrome 158 on macOS. Cloudflare usually still accepts the clearance. If it doesn't, pass the challenge in Firefox or Safari instead.
 ```
 
-That's usually fine. Only act on it if Cloudflare rejects the cookie.
+That's usually fine. Only act on it if Cloudflare rejects the cookie. For Firefox, only the version matters: it looks the same to Cloudflare on every operating system.
 
 ## Troubleshooting
 
 | Message | Fix |
 | --- | --- |
-| `Cloudflare rejected the clearance from your browser, or it has expired.` | Pass the check again and copy the new `cf_clearance`. Make sure the browser and the CLI are on the same network, VPN included, and the User-Agent is from the same browser as the cookie. If it keeps happening, try the other browser (Chrome or Safari). |
+| `Cloudflare rejected the clearance from your browser, or it has expired.` | Pass the check again and copy the new `cf_clearance`. Make sure the browser and the CLI are on the same network, VPN included, and the User-Agent is from the same browser as the cookie. If it keeps happening, try another browser (Chrome, Firefox or Safari). |
 | The check comes back partway through a long install | Get a new cookie and rerun with `--resume`. Lowering [Download Threads](Advanced#download-threads), e.g. `--download-threads 1`, makes it less likely. |
 | `--cf-cookie and --user-agent must be given together` | Give both, from the same browser. Check that an environment variable isn't supplying only one of them. |
-| `Firefox can't be impersonated` | Use Chrome or Safari. |
-| `The User-Agent isn't from a browser that can be impersonated` | Copy the User-Agent from Chrome or Safari on a computer, not a phone. |
+| `Firefox can't be impersonated` | Update the CLI to 1.49.0 or later, or use Chrome or Safari. |
+| `The User-Agent isn't from a browser that can be impersonated` | Copy the User-Agent from Chrome, Firefox or Safari on a computer, not a phone. |
 | `can't be used with --stalker-gamma-server-url` | Use one or the other. The [Stalker GAMMA Server](Stalker-GAMMA-Server) passes the check with its own browser. |
 
 ## Keep the cookie private
