@@ -137,3 +137,30 @@ Anomaly archives are never pruned.
 - `--skip-extract-on-hash-match`: skip extracting archives whose MD5 hash matches.
 - `--skip-github-downloads`: don't re-download GitHub addons that are already in your cache.
 - `--use-anomaly-mirror`: download Anomaly as an archive that extracts about 9× faster. See [Anomaly Mirror](Anomaly-Mirror).
+
+## Custom DNS Servers for curl
+
+The CLI fetches ModDB's pages, which give each addon's download link, through curl-impersonate, and curl looks up host names with your system's DNS resolver. To have it use other DNS servers, set `STALKER_GAMMA_CURL_DNS_SERVERS` to them: comma-separated, each with an optional port. IPv6 addresses go in brackets, e.g. `[2606:4700:4700::1111]`.
+
+**macOS and Linux (bash, zsh):**
+
+```bash
+export STALKER_GAMMA_CURL_DNS_SERVERS='1.1.1.1,8.8.8.8:53'
+stalker-gamma full-install
+```
+
+**fish:**
+
+```fish
+set -x STALKER_GAMMA_CURL_DNS_SERVERS '1.1.1.1,8.8.8.8:53'
+stalker-gamma full-install
+```
+
+**Windows (PowerShell):**
+
+```powershell
+$env:STALKER_GAMMA_CURL_DNS_SERVERS = '1.1.1.1,8.8.8.8:53'
+stalker-gamma full-install
+```
+
+Leave it unset to use the system's resolver. It only changes those ModDB page requests: the archive downloads themselves, GitHub and the GAMMA repos still use the system's resolver, and it does nothing when you use a [Stalker GAMMA Server](Stalker-GAMMA-Server), which fetches ModDB's pages for you.
