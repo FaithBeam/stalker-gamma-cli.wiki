@@ -82,6 +82,7 @@ stalker-gamma update apply
 
 | Command | Description |
 | --- | --- |
+| `cache backup` | Create an offline backup: a tar of your cache folder and your MO2 profile's `modpack_maker_list.txt` and `modlist.txt`, which `full-install --offline-archive-path` installs. Accepts `--output <path>` (a folder or file path; the current folder by default), `--verbose` and `--json`. See [Create Offline Install](Create-Offline-Install). |
 | `cache prune check` | List cached addon archives that are out of date and could be deleted, with their sizes. |
 | `cache prune apply` | Delete them. Anomaly archives are never pruned. |
 
