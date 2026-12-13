@@ -16,8 +16,6 @@ A full install needs about **150 GB** of free space (about 100 GB with [`--minim
 - [Advanced](Advanced): preserving settings, download threads, multiple profiles, resuming, custom repos
 - [Anomaly Mirror](Anomaly-Mirror): a faster-extracting Anomaly download
 - [Cloudflare: Choose an Option](Cloudflare-Options): compare the ways to get past ModDB's Cloudflare challenge
-- [Cloudflare Turnstile](Cloudflare-Turnstile): get past ModDB's Cloudflare challenge with your browser's cookie
-- [Stalker GAMMA Server](Stalker-GAMMA-Server): get past ModDB's Cloudflare challenge automatically (experimental)
 - [Offline Install](Offline-Install) / [Create Offline Install](Create-Offline-Install)
 - [FSR Upscaling](FSR-Upscaling): optional AMD FSR 1 addon for more FPS at a lower resolution
 
