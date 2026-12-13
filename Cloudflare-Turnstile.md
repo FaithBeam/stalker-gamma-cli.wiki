@@ -125,5 +125,8 @@ That's usually fine. Only act on it if Cloudflare rejects the cookie. For Firefo
 
 ## Other options
 
+See [Cloudflare: Choose an Option](Cloudflare-Options) for a comparison.
+
 - The [Stalker GAMMA Server](Stalker-GAMMA-Server) passes the check automatically in a browser running in Docker (experimental).
+- An [Offline Install](Offline-Install) installs from a cache archive and doesn't contact ModDB at all.
 - Connecting through a VPN in another country sometimes avoids the check altogether.

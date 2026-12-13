@@ -11,6 +11,7 @@
 - [Commands](Commands)
 - [Advanced](Advanced)
 - [Anomaly Mirror](Anomaly-Mirror)
+- [Cloudflare: Choose an Option](Cloudflare-Options)
 - [Cloudflare Turnstile](Cloudflare-Turnstile)
 - [Stalker GAMMA Server](Stalker-GAMMA-Server)
 - [FSR Upscaling](FSR-Upscaling)
